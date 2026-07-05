@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# Audio temporaire
+*.wav
+
+# Environnement virtuel
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fichiers de sous-titres (générés par le script, mais on peut vouloir les versionner)
+# Décommentez si vous NE voulez PAS versionner les sous-titres générés :
+# **/subtitle/
